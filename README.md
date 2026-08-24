@@ -1,6 +1,6 @@
 # HXL / MCP サンプル：取引先の商談サマリーウィジェット
 
-ブログ記事「Headless Experience Layer によるカスタムウィジェット：MCP 経由で取引先の商談サマリを AI エージェントアプリに表示する」のサンプルソース一式です。
+ブログ記事「[Headless Experience Layer によるカスタムウィジェット：MCP 経由で取引先の商談サマリを AI エージェントアプリに表示する](https://developer.salesforce.com/jpblogs/2026/08/headless-experience-layer-custom-ui-widget-jp)」のサンプルソース一式です。
 
 取引先名を渡すと、**商談数・フェーズ別商談数・未クローズ商談の合計金額**を、AI エージェントアプリ（ChatGPT / Claude など）にリッチなカードとして表示します。表示されるのは組織の実データです。
 

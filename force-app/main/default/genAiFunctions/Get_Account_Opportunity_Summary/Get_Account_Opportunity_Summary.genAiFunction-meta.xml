@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>取引先名から、商談件数・フェーズ別件数・未クローズ商談の合計金額を取得します。</description>
+    <developerName>Get_Account_Opportunity_Summary</developerName>
+    <invocationTarget>AccountOpportunitySummary</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+    <localDeveloperName>Get_Account_Opportunity_Summary</localDeveloperName>
+    <masterLabel>取引先の商談サマリーを取得</masterLabel>
+</GenAiFunction>

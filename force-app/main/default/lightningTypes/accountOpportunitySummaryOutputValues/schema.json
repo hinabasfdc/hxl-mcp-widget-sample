@@ -1,0 +1,16 @@
+{
+  "title": "Account Opportunity Summary Output Values",
+  "description": "AccountOpportunitySummary の Apex アクションのレスポンス payload",
+  "type": "object",
+  "lightning:type": "lightning__objectType",
+  "unevaluatedProperties": false,
+  "lightning:tags": [
+    "mcp"
+  ],
+  "properties": {
+    "summary": {
+      "title": "Summary",
+      "lightning:type": "@apexClassType/c__AccountOpportunitySummary$Summary"
+    }
+  }
+}

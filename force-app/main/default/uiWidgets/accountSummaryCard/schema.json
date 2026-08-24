@@ -1,0 +1,37 @@
+{
+  "title": "Account Opportunity Summary Widget",
+  "description": "取引先名、商談数、フェーズ別商談数、未クローズ商談の合計金額を表示します。",
+  "type": "object",
+  "properties": {
+    "attributes": {
+      "lightning:type": "lightning__objectType",
+      "properties": {
+        "accountName": {
+          "title": "取引先名",
+          "description": "取引先名",
+          "lightning:type": "lightning__textType"
+        },
+        "accountInitials": {
+          "title": "取引先名イニシャル",
+          "description": "アバターに表示する先頭1文字",
+          "lightning:type": "lightning__textType"
+        },
+        "stageSummaryText": {
+          "title": "フェーズ別商談数",
+          "description": "フェーズごとの商談件数",
+          "lightning:type": "lightning__textType"
+        },
+        "totalOpportunityCountText": {
+          "title": "商談数(表示用)",
+          "description": "商談の総数(単位付きの表示用テキスト)",
+          "lightning:type": "lightning__textType"
+        },
+        "openOpportunityAmountFormatted": {
+          "title": "未クローズ商談合計金額(表示用)",
+          "description": "クローズしていない商談の合計金額(3桁区切りの表示用テキスト)",
+          "lightning:type": "lightning__textType"
+        }
+      }
+    }
+  }
+}

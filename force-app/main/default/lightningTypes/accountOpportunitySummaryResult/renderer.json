@@ -1,0 +1,16 @@
+{
+  "renderer": {
+    "componentOverrides": {
+      "$": {
+        "definition": "@widget/c/accountSummaryCard",
+        "attributes": {
+          "accountName": "{!$attrs.outputValues.summary.accountName}",
+          "accountInitials": "{!$attrs.outputValues.summary.accountInitials}",
+          "totalOpportunityCountText": "{!$attrs.outputValues.summary.totalOpportunityCountText}",
+          "stageSummaryText": "{!$attrs.outputValues.summary.stageSummaryText}",
+          "openOpportunityAmountFormatted": "{!$attrs.outputValues.summary.openOpportunityAmountFormatted}"
+        }
+      }
+    }
+  }
+}

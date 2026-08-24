@@ -1,0 +1,5 @@
+{
+  "title": "Account Opportunity Summary",
+  "description": "Apex から返される取引先の商談サマリー情報",
+  "lightning:type": "@apexClassType/c__AccountOpportunitySummary$Summary"
+}

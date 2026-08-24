@@ -1,0 +1,15 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "summary" : {
+      "title" : "商談サマリー",
+      "description" : "取引先ごとの商談件数・フェーズ別件数・未クローズ商談合計金額",
+      "lightning:type" : "@apexClassType/c__AccountOpportunitySummary$Summary",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

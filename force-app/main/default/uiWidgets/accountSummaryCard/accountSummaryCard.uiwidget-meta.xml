@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UiWidgetBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Account Summary Card</masterLabel>
+    <description>取引先名、商談数、フェーズ別商談数、未クローズ商談の合計金額を表示します。</description>
+    <widgetType>JSON</widgetType>
+</UiWidgetBundle>

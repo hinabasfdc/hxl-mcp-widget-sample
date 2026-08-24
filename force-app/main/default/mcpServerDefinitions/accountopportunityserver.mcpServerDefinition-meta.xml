@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<McpServerDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>取引先の商談サマリー(商談数、フェーズ別件数、未クローズ商談合計金額)を検索して返します。</description>
+    <masterLabel>account-opportunity-summary-server</masterLabel>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>aa:apex-AccountOpportunitySummary</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>AccountOpportunitySummary</operation>
+        </apiDefinition>
+        <descriptionOverride>取引先名から、商談件数・フェーズ別件数・未クローズ商談の合計金額を取得します。</descriptionOverride>
+        <destructive>false</destructive>
+        <idempotent>true</idempotent>
+        <openWorld>false</openWorld>
+        <readOnly>true</readOnly>
+        <returnDirect>false</returnDirect>
+        <toolName>AccountOpportunitySummaryapex_AccountOpportunitySummary</toolName>
+        <toolTitle>AccountOpportunitySummary</toolTitle>
+        <uiResource>accountSummary</uiResource>
+    </tools>
+    <resources>
+        <resourceName>accountSummary</resourceName>
+        <resourceUri>ui://widget/lightningType/c__accountOpportunitySummaryResult</resourceUri>
+        <resourceTitle>Account Opportunity Summary</resourceTitle>
+        <description>取引先名、商談数、フェーズ別商談数、未クローズ商談合計金額を表示するウィジェット。</description>
+    </resources>
+</McpServerDefinition>

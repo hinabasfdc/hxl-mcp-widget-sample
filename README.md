@@ -43,4 +43,5 @@ sf project deploy start \
 
 ## 補足
 
-- ウィジェットの表示を変更しても AI エージェントアプリ側に反映されない場合は、クライアントが `resourceUri` をキーにテンプレートをキャッシュしているためです。LightningTypeBundle を新しい API 名（例：`…ResultV2`）にコピーし、`McpServerDefinition` の `<resourceUri>` / `<uiResource>` を更新して、コネクタを再登録してください（記事のコラム参照）。
+- ウィジェットの表示を変更しても AI エージェントアプリ側に反映されない場合は、まずクライアント側で「ツールの更新」を試してみてください。
+- それでも変更が反映されない場合は、`resourceUri` をキーにテンプレートをキャッシュしているようなので。LightningTypeBundle を新しい API 名（例：`…ResultV2`）にコピーし、`McpServerDefinition` の `<resourceUri>` / `<uiResource>` を更新して、コネクタを再登録してください（記事のコラム参照）。
